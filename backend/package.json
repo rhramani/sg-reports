@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "vite build --config vite.config.ts",
-    "start": "node ../dist/server/node-build.mjs",
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && vite build --config vite.config.ts",
+    "start": "node init && node ../dist/server/node-build.mjs",
     "seed:admin": "tsx src/seedAdmin.ts",
     "typecheck": "tsc --noEmit"
   },
